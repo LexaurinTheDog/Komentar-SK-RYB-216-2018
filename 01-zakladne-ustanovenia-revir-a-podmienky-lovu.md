@@ -36,6 +36,19 @@ Ustanovenie § 1 otvára Čl. I, ktorý tvorí celé vecné jadro zákona č. 21
 
 Príklad: Majiteľ rekreačného objektu má v záhrade okrasné jazierko s výmerou 60 m² bez prepojenia s potokom a chová v ňom kapry. Na takú plochu sa zákon nevzťahuje (ods. 2 písm. a). Ak by však jazierko bolo prepojené s vodným tokom, výnimka by sa neuplatnila a bolo by potrebné skúmať, či nejde o súčasť rybárskeho revíru (§ 3 ods. 8).
 
+
+<a name="jud-sk-34c1a0d65032549bd9d9"></a>
+
+**Judikatúra — § 1**
+
+[Krajský súd v Nitre · 4To/21/2023 · 2023-06-15 · ECLI:SK:KSNR:2023:4221010004.2](judikatura/7f526947eabe177430189310.md)
+
+**Relevantné odôvodnenie**
+
+> Rybárske právo patrí štátu, pričom sa vychádza z článku 4 Ústavy SR, podľa ktorého podzemné vody a vodné toky sú vo vlastníctve štátu, rybárske právo, okrem lovu rýb, zahŕňa ich ochranu a chov, pričom daná skutočnosť vyplýva aj z ustanovenia § 1 zákona č. 216/2018 Z. z. o rybárstve.
+
+**Význam pre ustanovenie** — Súd pri vymedzení rozsahu rybárskeho práva poukázal na § 1 a vysvetlil, že popri love rýb zahŕňa aj ich ochranu a chov.
+
 ### § 2 — Vymedzenie základných pojmov
 
 **Znenie predpisu:**
